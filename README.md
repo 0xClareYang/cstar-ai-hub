@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
+[Brand Center / 品牌资源](brand-center/)
+
 **Helping people stay in control as AI agents act.**
 
 When an AI agent sends an email, shares a file, or calls an API, people need to know where their data goes, what they are approving, and how to verify what happened. C-Star AI Hub is an early-stage research and builder initiative exploring these questions through reproducible experiments, open technical resources, and collaboration with Chinese-speaking developers.
