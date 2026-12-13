@@ -18,6 +18,7 @@ The research is independent of any one ecosystem. We choose technical settings b
 - [AI Incident Relay](https://github.com/0xClareYang/ai-incident-relay) is a standalone fact-checking demo that records claims, sources, and evidence from AI responses.
 - [Local AI privacy research outline](resources/local-ai-privacy-practical-guide-outline.md) outlines how to investigate where data goes in a local AI workflow.
 - [AI × Midnight Builder Meetup Hangzhou](events/2026-08-22-ai-midnight-builder-meetup-hangzhou.md) documents the August 2026 community event organized by Clare Yang.
+- [Beyond Coding — Hangzhou, December 12, 2026](events/2026-12-12-beyond-coding-hangzhou.md) archives the presentation outline and slides on developer value, AI-assisted delivery, and agent permissions and privacy. Discussion notes and media publication are pending.
 
 ## How we work
 

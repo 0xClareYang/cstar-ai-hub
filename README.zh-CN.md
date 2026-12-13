@@ -16,6 +16,7 @@ C-Star AI Hub 是面向华语开发者的早期 Agent Privacy 研究与实践项
 - [AI Incident Relay](https://github.com/0xClareYang/ai-incident-relay)：独立的事实核查演示，记录 AI 回答中的主张、来源和证据。
 - [Local AI 隐私实践教程研究提纲](resources/local-ai-privacy-practical-guide-outline.md)
 - [AI × Midnight Builder Meetup Hangzhou 活动记录](events/2026-08-22-ai-midnight-builder-meetup-hangzhou.md)
+- [2026-12-12 Beyond Coding 杭州活动记录](events/2026-12-12-beyond-coding-hangzhou.md) — 分享提纲与 PPT 已归档，实际反馈与影像发布待整理。
 
 公开资料遵循个人隐私、第三方版权和授权边界。
 

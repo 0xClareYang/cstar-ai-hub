@@ -26,6 +26,13 @@
 
 本记录不用于推断 C-Star 与第三方的官方合作、联合主办、赞助或任职关系。
 
+## Beyond Coding · Hangzhou
+
+- [Beyond Coding — AI 时代开发者的不可替代性](2026-12-12-beyond-coding-hangzhou.md)
+- 日期：2026-12-12；地点：杭州。
+- 组织者：Clare Yang / C-Star AI Hub。
+- 已归档分享提纲与可访问的 PPT；实际反馈与影像发布授权待整理。Bilibili 视频及精华切片为 Planned。
+
 ## 贡献活动资料
 
 如果你参与过相关活动并希望补充资料，请先确认内容可以公开，并说明来源、拍摄者或作者、授权范围以及是否包含个人信息。提交方式见 [CONTRIBUTING.md](../CONTRIBUTING.md)。
